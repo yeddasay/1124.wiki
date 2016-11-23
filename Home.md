@@ -5,7 +5,8 @@
 
 对自己的声音不熟，就像突然发现对“自我”没有想象中那么熟悉一样，有点儿错愕。> > 1. * **怎么会对自己的声音不熟悉呢？毕竟，声音和生命一样，是要陪伴我们一生的啊。。。。**
 
-_声音就是一颗裸露在空气里的心脏，没法遮掩。_某种程度上，# 你的声音就是你自己。## 可靠的环境中，越早袒露自己，就能越早自在
+_声音就是一颗裸露在空气里的心脏，没法遮掩。_某种程度上，你的声音就是你自己。
+可靠的环境中，越早袒露自己，就能越早自在
 
 写作和锻炼好声音，都是一辈子的事儿，我想一点一点，消融种种阻碍和隔阂，打通你和你的声音之间的连接
 总有一天，，你在开口的时候，忘记自己，而你的声音会在身体里复活
@@ -33,12 +34,15 @@ week 1～4～7
 2，接受，全盘接受中学会辨别和欣赏
 
 3，改变
+
+
+
 *how to come into my heart?
 1、[buy] a lot of tasty food for me
 
 2、fix me something tasty for meal
 
 3、become a tasty wizard
-**You know,such talk is actually I am a mirror of You.I’ll do that as well
 
+**You know,such talk is actually I am a mirror of You.I’ll do that as well
 delicate has a colour, taste, or smell which is pleasant and not strong or intense.
