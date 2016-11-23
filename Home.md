@@ -23,7 +23,7 @@ week 1～4～7
 ## 3，声音与节奏
 
 音乐的意思是让你放掉概念，一心一意去享受那个趣味，
-***
+
 尤其古典音乐，好几个音符稍纵即逝，在你专注于懂不懂的同时，音乐也流淌过去了，那么如何让我们的声音有趣，有味，有美？打磨声音技术
 
 二，重新认识自己
@@ -37,6 +37,7 @@ week 1～4～7
 
 
 > how to come into my heart?
+
 1、buy a lot of tasty food for me
 
 2、fix me something tasty for meal
